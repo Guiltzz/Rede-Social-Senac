@@ -40,7 +40,20 @@ body {
     border-radius: 50px;
     margin-right: 30px;
     border: 3px solid rgba(255, 0, 0, 0.726);
+    box-shadow: 0px 0px 10px rgb(255, 0, 0);
+    animation: rgb 20s linear infinite;
+
 }
+
+@keyframes rgb {
+  0%    { border-color: #00cc99; box-shadow: 0 0 10px #00cc99; }
+  20%   { border-color: #00bbcc; box-shadow: 0 0 10px #00bbcc; }
+  40%   { border-color: #0088ff; box-shadow: 0 0 10px #0088ff; }
+  60%   { border-color: #0044ff; box-shadow: 0 0 10px #0044ff; }
+  80%   { border-color: #4400ff; box-shadow: 0 0 10px #4400ff; }
+  100%  { border-color: #00cc99; box-shadow: 0 0 10px #00cc99; }
+}
+
 
 .logoprincipal{
     height: 50px;
@@ -51,7 +64,8 @@ body {
 }
 
 .itens {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: aliceblue;
   font-size: 25px;
   text-decoration: none;
   margin-top: 25px;
