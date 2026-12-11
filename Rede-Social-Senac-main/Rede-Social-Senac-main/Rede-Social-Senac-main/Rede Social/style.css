@@ -6,6 +6,24 @@ body {
   font-family: Arial, sans-serif;
 }
 
+
+.botao-temporario {
+    background-color: #8b5cf6;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-temporario:hover {
+    background-color: #7042d4;
+}
+
+
 .barra-superior {
     background-color: #130d26;
     display: flex;
@@ -14,6 +32,33 @@ body {
     height: 70px;
     padding: 0 32px;
     border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.icone-busca{
+    color: #ffffff;
+    margin-top: 4px;
+}
+
+.icon{
+    color: #fff;
+    font-size: 20px;
+}
+
+.buscar{
+    background-color: #3c089700;
+    border: none;
+    margin: 8px 0;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    width: 100%;
+    outline: none;
+    caret-color: #fff;
+    
+}
+
+.buscar-musica{
+    margin-left: -20px;
 }
 
 .logo-marca {
@@ -55,6 +100,7 @@ body {
 }
 
 
+
 .acoes {
     color: #f4f0ff;
     display: flex;
@@ -64,9 +110,10 @@ body {
 }
 
 .acoes img {
-    width: 40px;
-    height: 40px;
-    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
 }
 
 .principal {
@@ -176,7 +223,7 @@ body {
     color: #0f0a1e;
     border: none;
     font-weight: bold;
-    transition: transform 0.2s, box-shadow 0.2s;
+    
 }
 
 .botaopublicar:hover {
@@ -202,15 +249,28 @@ body {
 }
 .logo{
     display: block;
-    width: 80px;
+    width: auto;
     height: auto;
-    border-radius: 50px;
-    margin-right: 120px;
+    border-radius: 50%;
+    margin-right: 45px;
     border: 3px solid #22d3c5;
     box-shadow: 0px 0px 10px #22d3c5;
-    animation: rgb 20s linear infinite;
+    animation: rgb 15s linear infinite;
 
 }
+
+.logo-stories{
+    display: block;
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 45px;
+    border: 3px solid #8a8a8a;
+    box-shadow: 0px 0px 10px #8a8a8a;
+    
+
+}
+
 
 @keyframes rgb {
   0%    { border-color: #22d3c5; box-shadow: 0 0 10px #22d3c5; }
