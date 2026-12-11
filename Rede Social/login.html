@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Tela de login</title>
+</head>
+<body>
+    
+    <a href="index.html" class="botao-temporario">Voltar para Home</a>
+    <div class="container" id="container">
+
+        <div class="form-container cadastro">
+            <form>
+                <h1>Criar Conta</h1>
+                <div class="icones">
+                <a href="#" class="icons">
+                    <i class="fa-brands fa-google"></i><i class="fa-brands fa-facebook-f"></i>
+                </a>
+                </div>
+                <span>Ou cadastre-se</span>
+                <input type="text" placeholder="Digite o seu nome...">
+                <input type="email" placeholder="Digite o seu email...">
+                <input type="password" placeholder="Digite a sua senha...">
+                <button>Criar Conta</button>
+            </form>
+        </div>
+        <div class="form-container entrar">
+            <form>
+                <h1>Entrar</h1>
+                <div class="icones">
+                <a href="#" class="icons">
+                    <i class="fa-brands fa-google"></i>
+                </a>
+                <a href="#" class="icons">
+                   <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                </div>
+                <span>Ou entre com o seu email e senha</span>
+                <input type="email" placeholder="Digite o seu email...">
+                <input type="password" placeholder="Digite a sua senha...">
+                <a href="#">Esqueceu a sua senha?</a>
+                <button>Entrar</button>
+            </form>
+        </div>
+        <div class="alternar-container">
+            <div class="alternar">
+                <div class="alternar-painel alternar-esquerdo">
+                    <h1>Bem-vindo de volta!</h1>
+                    <p>Insira seus dados pessoais para utilizar todos os recursos do site</p>
+                    <button class="login" id="login">
+                        Entre
+                    </button>
+                </div>
+                <div class="alternar-painel alternar-direito">
+                    <h1>por enquanto cadastre-se</h1>
+                    <p>Cadastre seus dados pessoais para utilizar todos os recursos do site</p>
+                    <button class="login" id="cadastro">
+                        Criar Conta
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
