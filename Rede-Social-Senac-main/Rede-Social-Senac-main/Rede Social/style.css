@@ -1,0 +1,787 @@
+
+/* =========================================
+   1. CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #0f0a1e;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   2. CABEÇALHO SUPERIOR
+========================================= */
+
+.barra-superior {
+    background-color: #130d26;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 32px;
+    border-bottom: 1px solid rgba(139, 92, 246, 0.15);
+    flex-shrink: 0;
+}
+
+.logo-marca {
+    color: #f4f0ff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+.botao-temporario {
+    background-color: #8b5cf6;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-temporario:hover {
+    background-color: #7042d4;
+}
+
+
+/* =========================================
+   3. BARRA DE PESQUISA DO CABEÇALHO
+========================================= */
+
+.pesquisa {
+    background-color: rgba(167, 139, 250, 0.1);
+    color: #f4f0ff;
+    display: flex;
+    align-items: center;
+    width: 450px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 50px;
+    border: 1px solid transparent;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.pesquisa:hover {
+    border-color: #49007a;
+    box-shadow: 0 0 10px rgba(74, 0, 134, 0.35);
+}
+
+.icone-busca {
+    color: #ffffff;
+    margin-top: 4px;
+}
+
+.buscar {
+    background-color: transparent;
+    border: none;
+    margin: 8px 0;
+    padding: 10px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    width: 100%;
+    outline: none;
+    caret-color: #fff;
+    color: #f4f0ff;
+}
+
+.buscar-musica {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+}
+
+
+/* =========================================
+   4. ÍCONES E PERFIL DO CABEÇALHO
+========================================= */
+
+.acoes {
+    color: #f4f0ff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 25px;
+}
+
+.icon {
+    color: #fff;
+    font-size: 20px;
+}
+
+.acoes img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   5. ESTRUTURA PRINCIPAL DA PÁGINA
+========================================= */
+
+.principal {
+    background-color: transparent;
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 70px);
+}
+
+.container {
+    background-color: #130d26;
+    width: 350px;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* =========================================
+   6. MENU LATERAL ESQUERDO
+========================================= */
+
+.menu {
+    background-color: #0d091a;
+    width: 260px;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 10px 0 0;
+    flex: 0 0 16%;
+}
+
+/* Itens principais */
+
+.menu-principal a,
+.item-menu {
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    gap: 15px;
+    margin-bottom: 5px;
+    padding: 12px 18px;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    color: #c8c3d1;
+    transition: 0.3s;
+}
+
+.item-menu:hover {
+    background-color: #252033;
+}
+
+/* Item selecionado */
+
+.item-menu.ativo {
+    background-color: #30243d;
+    color: #473cff;
+}
+
+/* Ícones do menu principal */
+
+.menu-principal a i {
+    font-size: 25px;
+    width: 35px;
+    text-align: center;
+}
+
+/* =========================================
+   7. SUA BIBLIOTECA
+========================================= */
+
+.menu-secundario {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Título da biblioteca */
+
+.titulo-menu {
+    color: #898397;
+    font-size: 13px;
+    font-weight: 500;
+    margin: 0 15px 8px;
+    letter-spacing: 1px;
+}
+
+/* Links da biblioteca */
+
+.menu-secundario a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    font-size: 15px;
+    color: #aaa4b8;
+    font-weight: 400;
+    text-decoration: none;
+    transition: 0.3s;
+    margin-bottom: 5px;
+}
+
+.menu-secundario a:hover {
+    background-color: #252033;
+    color: #f4f0ff;
+}
+
+.menu-secundario a i {
+    font-size: 20px;
+    width: 25px;
+    text-align: center;
+}
+
+
+/* =========================================
+   8. RODAPÉ DO MENU LATERAL
+========================================= */
+
+.menu-rodape {
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Botão Criar Post */
+
+.criar-post-menu {
+    display: flex;
+    justify-content: center;
+    padding: 15px 0 15px;
+}
+
+.botao-criar-post {
+    width: 85%;
+    max-width: 220px;
+    height: 38px;
+    background: linear-gradient(90deg, #ff4b24, #ff572f);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.botao-criar-post:hover {
+    filter: brightness(1.1);
+}
+
+/* Perfil do usuário */
+
+.perfil-usuario {
+    margin-top: 0;
+    padding: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.perfil-usuario img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.perfil-usuario p {
+    color: #e5e1eb;
+    font-size: 13px;
+    margin: 0;
+}
+
+.perfil-usuario span {
+    color: #898397;
+    font-size: 11px;
+}
+
+.perfil-usuario i {
+    color: #8b82a8;
+    margin-left: auto;
+}
+
+
+/* =========================================
+   9. ÁREA CENTRAL DO FEED
+========================================= */
+
+.meio {
+    background-color: rgba(167, 139, 250, 0.05);
+    flex: 0 1 1400px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================
+   10. STORIES
+========================================= */
+
+.feed {
+    background-color: transparent;
+    display: flex;
+    padding: 6px 32px;
+    justify-content: center;
+    height: 90px;
+    margin-top: 10px;
+}
+
+.logo {
+    display: block;
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 45px;
+    border: 3px solid #22d3c5;
+    box-shadow: 0 0 10px #22d3c5;
+    animation: rgb 15s linear infinite;
+}
+
+.logo-stories {
+    display: block;
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 45px;
+    border: 3px solid #8a8a8a;
+    box-shadow: 0 0 10px #8a8a8a;
+}
+
+
+/* Animação das bordas dos stories */
+
+@keyframes rgb {
+    0% {
+        border-color: #12726a;
+        box-shadow: 0 0 10px #22d3c5;
+    }
+
+    25% {
+        border-color: #3b82f6;
+        box-shadow: 0 0 10px #3b82f6;
+    }
+
+    50% {
+        border-color: #8b5cf6;
+        box-shadow: 0 0 10px #8b5cf6;
+    }
+
+    75% {
+        border-color: #ff3d71;
+        box-shadow: 0 0 10px #ff3d71;
+    }
+
+    100% {
+        border-color: #22d3c5;
+        box-shadow: 0 0 10px #22d3c5;
+    }
+}
+
+
+/* =========================================
+   11. CRIAR PUBLICAÇÃO NO FEED
+========================================= */
+
+.post {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #1a1235;
+    margin: 30px;
+    padding: 13px;
+    border-radius: 20px;
+    border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.perfil {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.campopost {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    color: #f4f0ff;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* Botão de áudio */
+
+.botao-audio {
+    width: 65px;
+    height: 40px;
+    background: linear-gradient(135deg, #ff7b35, #ff416c);
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.botao-audio img {
+    width: 55px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   12. CARD DAS PUBLICAÇÕES
+========================================= */
+
+.postvertical {
+    display: flex;
+    flex-direction: column;
+    background-color: #1a1235;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(139, 92, 246, 0.15);
+    gap: 3px;
+}
+
+/* Cabeçalho do post */
+
+.post2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.perfil2 {
+    width: 75px;
+    height: 75px;
+    border-radius: 40%;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.informacoes-post {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.post2 .nome {
+    margin: 0;
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
+}
+
+.post2 .data {
+    margin: 0;
+    font-size: 14px;
+    color: #8b82a8;
+}
+
+/* Menu de opções do post */
+
+.menupost {
+    margin-left: auto;
+    margin-right: 10px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   13. LEGENDA DO POST
+========================================= */
+
+.legenda-post {
+    margin-left: 45px;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.texto-legenda {
+    color: #f4f0ff;
+    font-size: 17px;
+    margin: 0 0 6px;
+    font-weight: 500;
+}
+
+.postvertical .mensagem {
+    color: #a99fbd;
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* =========================================
+   14. BLOCO DA MÚSICA
+========================================= */
+
+.musicavertical {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    flex: 1;
+    align-items: flex-start;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.titulo {
+    margin: 0;
+    font-size: 23px;
+    color: #cecbcb;
+}
+
+.banda {
+    font-size: 18px;
+    margin-bottom: -3px;
+    color: #cecbcb;
+    margin-top: 2px;
+}
+
+.musica {
+    display: flex;
+    background-color: rgba(13, 0, 32, 0.5);
+    border-radius: 20px;
+    align-items: center;
+    margin-left: 40px;
+    width: calc(100% - 80px);
+    overflow: hidden;
+}
+
+/* Capa da música */
+
+.fotomusica {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Player de áudio */
+
+.audio {
+    margin-top: 20px;
+    width: 100%;
+    color-scheme: dark;
+}
+
+
+/* =========================================
+   15. INTERAÇÕES DO POST
+========================================= */
+
+.interacoes {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 5px 5px 0;
+}
+
+.interacoes button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: transparent;
+    border: none;
+    color: #bcb3ce;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.interacoes button:hover {
+    color: #a78bfa;
+}
+
+.interacoes .salvar {
+    margin-left: auto;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   16. COLUNA DIREITA
+========================================= */
+
+/* COLUNA DIREITA */
+
+.destaque {
+    flex: 0 0 330px;
+    min-width: 0;
+    padding: 20px 15px;
+    background: #0f0a1e;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* CARTÕES */
+
+.cartao-direita {
+    width: 100%;
+    padding: 17px 15px;
+    background: #191329;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+/* TÍTULOS */
+
+.titulo-cartao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+}
+
+.titulo-cartao h3 {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.titulo-cartao a {
+    color: #aaa0bd;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+/* INFORMAÇÕES */
+
+.info-direita {
+    flex: 1;
+    min-width: 0;
+}
+
+.info-direita p {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 5px;
+}
+
+.info-direita span {
+    color: #aaa4b8;
+    font-size: 12px;
+}
+
+/* MÚSICAS EM ALTA */
+
+.item-alta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.posicao {
+    color: #fff;
+    font-size: 19px;
+    font-weight: bold;
+    width: 24px;
+    text-align: center;
+}
+
+.item-alta img {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* SUGESTÕES E COMUNIDADES */
+
+.item-sugestao,
+.item-comunidade {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-sugestao img,
+.item-comunidade img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.item-comunidade img {
+    border-radius: 12px;
+}
+
+/* BOTÕES */
+
+.item-sugestao button,
+.item-comunidade button {
+    border: none;
+    border-radius: 25px;
+    padding: 10px 15px;
+    background: #29213e;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.item-sugestao button:hover,
+.item-comunidade button:hover {
+    background: #3a2c55;
+}
+
+
+/* =========================================
+   17. ELEMENTOS ANTIGOS / AUXILIARES
+========================================= */
+
+.logoprincipal {
+    height: 50px;
+    width: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.itens {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #f4f0ff;
+    font-size: 25px;
+    text-decoration: none;
+    margin-top: 80px;
+    margin-left: 25px;
+    transition: color 0.25s, margin-left 0.25s;
+}
+
+.itens:hover {
+    color: #22d3c5;
+    margin-left: 30px;
+}
