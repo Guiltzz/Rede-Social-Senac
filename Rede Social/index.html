@@ -1,133 +1,459 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rede Social</title>
+
+    <title>vinil. | Rede Social Musical</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
+
 <body>
-      
+
+    <!-- =====================================
+         1. CABEÇALHO SUPERIOR
+    ====================================== -->
 
     <header class="barra-superior">
 
-    <div class="logo-marca">
-        vinil<span>.</span>
-    </div>
+        <!-- Logo -->
+        <div class="logo-marca">
+            vinil<span>.</span>
+        </div>
 
-    <div class="pesquisa">
-        <a href="#" class="icone-busca">
+        <!-- Barra de pesquisa -->
+        <div class="pesquisa">
+
+            <a href="#" class="icone-busca">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <input
+                type="text"
+                placeholder="Buscar músicas, artistas e pessoas..."
+                class="buscar"
+            >
+
+        </div>
+
+        <!-- Ícones e perfil -->
+        <div class="acoes">
+
+            <a href="#" class="icon">
+                <i class="fa-duotone fa-solid fa-message"></i>
+            </a>
+
+            <a href="#" class="icon">
+                <i class="fa-solid fa-bell"></i>
+            </a>
+
+            <img src="img/tameimpala.png" alt="Foto de perfil">
+
+        </div>
+
+        <!-- Botão temporário de login -->
+        <a href="login.html" class="botao-temporario">
+            Ir para Login
+        </a>
+
+    </header>
+
+
+    <!-- =====================================
+         2. CONTEÚDO PRINCIPAL
+    ====================================== -->
+
+    <main class="principal">
+
+
+        <!-- =================================
+             3. MENU LATERAL ESQUERDO
+        ================================== -->
+
+        <aside class="menu">
+
+            <!-- Menu principal -->
+            <nav class="menu-principal">
+
+                <a href="#" class="item-menu ativo">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Início</span>
+                </a>
+
+                <a href="#" class="item-menu">
                     <i class="fa-solid fa-magnifying-glass"></i>
-                </a>
-        <input type="text" placeholder="Buscar músicas, artistas e pessoas..." class="buscar">
-    </div>
-
-    <div class="acoes">
-
-       <a href="#" class="icon">
-                    <i class="fa-duotone fa-solid fa-message"></i>
-                </a>
-                <a href="#" class="icon">
-                    <i class="fa-solid fa-bell"></i>
+                    <span>Explorar</span>
                 </a>
 
-        <img src="img/tameimpala.png" alt="Foto de perfil">
+                <a href="#" class="item-menu">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Comunidades</span>
+                </a>
 
-    </div>
-    <a href="login.html" class="botao-temporario">Ir para Login</a>
-</header>
+                <a href="#" class="item-menu">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>Mensagens</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-regular fa-bell"></i>
+                    <span>Notificações</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Perfil</span>
+                </a>
+
+            </nav>
 
 
-    <div class="principal">
+            <!-- Sua biblioteca -->
+            <nav class="menu-secundario">
+
+                <p class="titulo-menu">
+                    <i class="fa-solid fa-book-open"></i>
+                    SUA BIBLIOTECA
+                </p>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Músicas Curtidas</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-solid fa-compact-disc"></i>
+                    <span>Minhas Faixas</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-solid fa-user-group"></i>
+                    <span>Seguindo</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <span>Itens Salvos</span>
+                </a>
+
+            </nav>
 
 
-        <div class="menu">
-        <a href="index.html" class="itens">Home</a>
-        <a href="index.html" class="itens">Publicar</a>
-        <a href="index.html" class="itens">Explorar</a>
-        <a href="index.html" class="itens">Comunidades</a>
-        <a href="index.html" class="itens">Mensagens</a>
-        <a href="perfil.html" class="itens">Perfil</a>
+            <!-- Rodapé do menu -->
+            <div class="menu-rodape">
+
+                <!-- Botão criar publicação -->
+                <div class="criar-post-menu">
+
+                    <button class="botao-criar-post">
+                        <i class="fa-solid fa-plus"></i>
+                        Criar Post
+                    </button>
+
+                </div>
+
+                <!-- Perfil do usuário -->
+                <div class="perfil-usuario">
+
+                    <img src="img/tameimpala.png" alt="Foto de perfil">
+
+                    <div>
+                        <p>Seu Nome</p>
+                        <span>@seuusuario</span>
+                    </div>
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =================================
+             4. ÁREA CENTRAL / FEED
+        ================================== -->
+
+        <section class="meio">
+
+
+            <!-- Stories -->
+            <div class="feed">
+
+                <img
+                    src="img/Ícone de Mais Branco Minimalista.png"
+                    alt="Adicionar story"
+                    class="logo-stories"
+                >
+
+                <img src="img/radioheadlogo.png" alt="Story Radiohead" class="logo">
+
+                <img src="img/marshmellologo.png" alt="Story Marshmello" class="logo">
+
+                <img src="img/billieelishlogo.png" alt="Story Billie Eilish" class="logo">
+
+                <img src="img/taylorlogo.png" alt="Story Taylor Swift" class="logo">
+
+                <img src="img/drakelogo.png" alt="Story Drake" class="logo">
+
+                <img src="img/Post_Malone.png" alt="Story Post Malone" class="logo">
+
+            </div>
+
+
+            <!-- Criar publicação no feed -->
+            <div class="post">
+
+                <img
+                    src="img/tameimpala.png"
+                    alt="Sua foto de perfil"
+                    class="perfil"
+                >
+
+                <input
+                    type="text"
+                    placeholder="O que está ouvindo agora?"
+                    class="buscar buscar-musica"
+                >
+
+                <button class="botao-audio">
+                    <img
+                        src="img/Ícone Minimalista de Onda Sonora.png"
+                        alt="Adicionar áudio"
+                    >
+                </button>
+
+            </div>
+
+
+            <!-- =================================
+                 5. PUBLICAÇÃO MUSICAL
+            ================================== -->
+
+            <article class="postvertical">
+
+
+                <!-- Cabeçalho da publicação -->
+                <div class="post2">
+
+                    <img
+                        src="img/arcticmonkeysperfil.png"
+                        alt="Perfil Arctic Monkeys"
+                        class="perfil2"
+                    >
+
+                    <div class="informacoes-post">
+
+                        <p class="nome">
+                            Arctic Monkeys
+                        </p>
+
+                        <p class="data">
+                            2h atrás
+                        </p>
+
+                    </div>
+
+                    <button class="menupost">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </button>
+
+                </div>
+
+
+                <!-- Legenda da publicação -->
+                <div class="legenda-post">
+
+                    <p class="texto-legenda">
+                        Uma música que nunca perde o significado. 🖤
+                    </p>
+
+                    <p class="mensagem">
+                        I'm going back to 505.
+                    </p>
+
+                </div>
+
+
+                <!-- Música compartilhada -->
+                <div class="musica">
+
+                    <!-- Capa -->
+                    <img
+                        src="img/505.png"
+                        alt="Capa da música 505"
+                        class="fotomusica"
+                    >
+
+                    <!-- Informações e áudio -->
+                    <div class="musicavertical">
+
+                        <h2 class="titulo">
+                            505
+                        </h2>
+
+                        <p class="banda">
+                            Arctic Monkeys
+                        </p>
+
+                        <audio controls class="audio">
+
+                            <source src="505.mp3" type="audio/mpeg">
+
+                            Seu navegador não suporta áudio.
+
+                        </audio>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Interações da publicação -->
+                <div class="interacoes">
+
+                    <button>
+                        <i class="fa-regular fa-heart"></i>
+                        <span>2,4k</span>
+                    </button>
+
+                    <button>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>186</span>
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-repeat"></i>
+                    </button>
+
+                    <button class="salvar">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- =================================
+             6. COLUNA DIREITA
+        ================================== -->
+
+        <aside class="destaque">
+
+             <!-- Músicas em alta -->
+    <section class="cartao-direita">
+        <div class="titulo-cartao">
+            <h3>Em alta agora 🔥</h3>
+            <a href="#">Ver mais ›</a>
         </div>
-    
 
-        <div class="meio">
-
-
-        
-    <div class= "feed">
-        <img src="img/Ícone de Mais Branco Minimalista.png" alt="stories" class="logo-stories">
-        <img src="img/radioheadlogo.png" alt="Logo do Radiohead" class="logo">
-        <img src="img/marshmellologo.png" alt="Logo do Marshmello" class="logo">
-        <img src="img/billieelishlogo.png" alt="Logo da Billie Eilish" class="logo">
-        <img src="img/taylorlogo.png" alt="Logo do Taylor Swift" class="logo">
-        <img src="img/drakelogo.png" alt="Logo do Drake" class="logo">
-        <img src="img/Post_Malone.png" alt="logo do Post Malone" class="logo">
-    
-    </div>
-
-    <div class= "post">
-        <img src="img/tameimpala.png" alt="Perfil um" class="perfil">
-    <input type="text" placeholder="O que está ouvindo agora?" class="buscar buscar-musica">
-
-    <button class="botao-audio">
-           <img src="img/audio.png" alt="Áudio">
-    </button>
-</div>
-
-
-
-<div class="postvertical">
-
-    <div class="post2">
-    <img src="img/arcticmonkeysperfil.png" alt="Perfil dois" class="perfil2">
-    <p class="nome">Arctic Monkeys</p>
-    <p class="data">2 dias atrás</p>
-
-    <span><img src="img/menu-dots-vertical-branco.png" alt="Menu" class="menupost"></span>
-    
-    </div>
-    
-    
-    <div class="musica">
-
-        
-
-        <img src="img/505.png" alt="Perfil e musica" class="fotomusica">
-        
-        <div class="musicavertical">
-
-        <h1 class="titulo">505</h1>
-        <p class="banda">Arctic Monkeys</p>
-
-        <audio controls class="audio">
-  
-            <source src="505.mp3" type="audio/mpeg">
-            
-            Seu navegador não suporta áudio.
-</audio>
-        
+        <div class="item-alta">
+            <span class="posicao">1</span>
+            <img src="img/ordinary.png" alt="Capa de Ordinary">
+            <div class="info-direita">
+                <p>Street Spirit</p>
+                <span>Radiohead</span>
+            </div>
         </div>
 
-        
+        <div class="item-alta">
+            <span class="posicao">2</span>
+            <img src="img/beautiful-things.png" alt="Capa de Beautiful Things">
+            <div class="info-direita">
+                <p>Beautiful Things</p>
+                <span>Benson Boone</span>
+            </div>
+        </div>
+
+        <div class="item-alta">
+            <span class="posicao">3</span>
+            <img src="img/dtmf.png" alt="Capa de DtMF">
+            <div class="info-direita">
+                <p>DtMF</p>
+                <span>Bad Bunny</span>
+            </div>
+        </div>
+    </section>
 
 
-</div>
+    <!-- Sugestões de pessoas -->
+    <section class="cartao-direita">
+        <div class="titulo-cartao">
+            <h3>Sugestões para você</h3>
+            <a href="#">Ver mais ›</a>
+        </div>
 
-    
-</div>
+        <div class="item-sugestao">
+            <img src="img/duda.png" alt="Foto de duda.sx">
+            <div class="info-direita">
+                <p>duda.sx</p>
+                <span>Segue você</span>
+            </div>
+            <button>Seguir</button>
+        </div>
+
+        <div class="item-sugestao">
+            <img src="img/trixie.png" alt="Foto de trixie.mp3">
+            <div class="info-direita">
+                <p>trixie.mp3</p>
+                <span>Segue você</span>
+            </div>
+            <button>Seguir</button>
+        </div>
+
+        <div class="item-sugestao">
+            <img src="img/marcelo.png" alt="Foto de marcelозera">
+            <div class="info-direita">
+                <p>marcelozera</p>
+                <span>Segue você</span>
+            </div>
+            <button>Seguir</button>
+        </div>
+    </section>
 
 
-</div>
-    
+    <!-- Comunidades -->
+    <section class="cartao-direita">
+        <div class="titulo-cartao">
+            <h3>Comunidades</h3>
+            <a href="#">Ver mais ›</a>
+        </div>
+
+        <div class="item-comunidade">
+            <img src="img/rock-forever.png" alt="Comunidade Rock Forever">
+            <div class="info-direita">
+                <p>Rock Forever</p>
+                <span>124k membros</span>
+            </div>
+            <button>Entrar</button>
+        </div>
+
+        <div class="item-comunidade">
+            <img src="img/mundo-rap.png" alt="Comunidade Mundo do Rap">
+            <div class="info-direita">
+                <p>Mundo do Rap</p>
+                <span>87k membros</span>
+            </div>
+            <button>Entrar</button>
+        </div>
+    </section>
+
+        </aside>
 
 
-    <div class="destaque">
-        <p></p>
-    </div>
+    </main>
 
-
-    </div>
 </body>
 </html>
