@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>vinil. | Entrar</title>
+    <link rel="icon" type="image/png" href="img/foto-logo.png">
+
+    <!-- CSS (temas primeiro, depois o login) -->
+    <link rel="stylesheet" href="temas.css">
+    <link rel="stylesheet" href="login.css">
+    <script src="tema.js"></script>
+
+    <!-- Font Awesome e fontes (as mesmas do feed) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Topo: logo + voltar -->
+    <div class="topo-login">
+        <a href="index.html" class="logo-marca">vinil<span>.</span></a>
+        <a href="index.html" class="botao-temporario">Voltar para Home</a>
+    </div>
+
+    <div class="container" id="container">
+
+        <!-- Criar conta -->
+        <div class="form-container cadastro">
+            <form action="index.html">
+                <h1>Criar Conta</h1>
+
+                <div class="icones">
+                    <a href="#" title="Cadastrar com Google" aria-label="Cadastrar com Google">
+                        <i class="fa-brands fa-google"></i>
+                    </a>
+                    <a href="#" title="Cadastrar com Facebook" aria-label="Cadastrar com Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+
+                <span>Ou cadastre-se com o seu e-mail</span>
+
+                <input type="text" placeholder="Digite o seu nome..." aria-label="Nome">
+                <input type="email" placeholder="Digite o seu e-mail..." aria-label="E-mail">
+                <input type="password" placeholder="Digite a sua senha..." aria-label="Senha">
+
+                <button type="submit">Criar Conta</button>
+            </form>
+        </div>
+
+        <!-- Entrar -->
+        <div class="form-container entrar">
+            <form action="index.html">
+                <h1>Entrar</h1>
+
+                <div class="icones">
+                    <a href="#" title="Entrar com Google" aria-label="Entrar com Google">
+                        <i class="fa-brands fa-google"></i>
+                    </a>
+                    <a href="#" title="Entrar com Facebook" aria-label="Entrar com Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+
+                <span>Ou entre com o seu e-mail e senha</span>
+
+                <input type="email" placeholder="Digite o seu e-mail..." aria-label="E-mail">
+                <input type="password" placeholder="Digite a sua senha..." aria-label="Senha">
+
+                <a href="#" class="esqueci-senha">Esqueceu a sua senha?</a>
+
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+
+        <!-- Painel colorido que desliza -->
+        <div class="alternar-container">
+            <div class="alternar">
+
+                <div class="alternar-painel alternar-esquerdo">
+                    <h1>Bem-vindo de volta!</h1>
+                    <p>Entre com a sua conta para continuar ouvindo e compartilhando música.</p>
+                    <button type="button" class="login" id="login">Entrar</button>
+                </div>
+
+                <div class="alternar-painel alternar-direito">
+                    <h1>Novo por aqui?</h1>
+                    <p>Crie a sua conta e compartilhe o que você está ouvindo com outras pessoas.</p>
+                    <button type="button" class="login" id="cadastro">Criar Conta</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Seletor de tema -->
+    <div class="seletor-tema">
+
+        <div class="menu-tema" id="menuTema">
+            <button type="button" data-tema="roxo">
+                <span class="amostra roxo"></span> Roxo escuro
+            </button>
+            <button type="button" data-tema="claro">
+                <span class="amostra claro"></span> Claro
+            </button>
+            <button type="button" data-tema="laranja">
+                <span class="amostra laranja"></span> Laranja
+            </button>
+        </div>
+
+        <button type="button" class="botao-tema" id="botaoTema" title="Trocar paleta de cores">
+            <i class="fa-solid fa-palette"></i>
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
