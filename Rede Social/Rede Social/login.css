@@ -1,0 +1,322 @@
+:root {
+    --bg-principal: #111010;
+    --bg-card: #1C1A19;
+    --bg-input: #2A2624;
+    --borda-sutil: rgba(245, 176, 65, 0.16);
+    --destaque: #FF6B2B;
+    --destaque-hover: #E55A1F;
+    --ambar: #F5B041;
+    --texto-principal: #F7F3EE;
+    --texto-suave: #A39B93;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-principal);
+    background-image: radial-gradient(circle at top, rgba(255, 107, 43, 0.08), transparent 55%);
+    color: var(--texto-principal);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    height: 100vh;
+}
+
+h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: 26px;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+/* =========================================
+   TOPO (LOGO + BOTÃO VOLTAR)
+========================================= */
+
+.topo-login {
+    width: 768px;
+    max-width: 92%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-marca {
+    color: var(--texto-principal);
+    font-family: 'Fraunces', serif;
+    font-size: 34px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo-marca span {
+    color: var(--destaque);
+    margin-left: 3px;
+}
+
+.botao-temporario {
+    background-color: var(--bg-card);
+    color: var(--texto-principal);
+    border: 1px solid var(--borda-sutil);
+    padding: 9px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: 'Sora', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.botao-temporario:hover {
+    border-color: var(--destaque);
+    color: var(--destaque);
+}
+
+/* =========================================
+   CONTAINER PRINCIPAL
+========================================= */
+
+.container {
+    background-color: var(--bg-card);
+    border: 1px solid var(--borda-sutil);
+    border-radius: 28px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.6);
+    position: relative;
+    overflow: hidden;
+    width: 768px;
+    max-width: 92%;
+    min-height: 440px;
+}
+
+.container p {
+    font-size: 14px;
+    line-height: 21px;
+    margin: 18px 0 24px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.container span {
+    font-size: 12px;
+    color: var(--texto-suave);
+    margin-bottom: 6px;
+}
+
+.container a.esqueci-senha {
+    color: var(--texto-suave);
+    font-size: 12px;
+    text-decoration: none;
+    margin: 12px 0 6px;
+    transition: 0.2s;
+}
+
+.container a.esqueci-senha:hover {
+    color: var(--ambar);
+}
+
+.container button {
+    background-color: var(--destaque);
+    color: #fff;
+    font-family: 'Sora', sans-serif;
+    font-size: 12px;
+    padding: 11px 42px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.container button:hover {
+    background-color: var(--destaque-hover);
+}
+
+.container button.login {
+    background-color: transparent;
+    border-color: #fff;
+}
+
+.container button.login:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.container form {
+    background-color: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    height: 100%;
+}
+
+.container input {
+    background-color: var(--bg-input);
+    color: var(--texto-principal);
+    border: 1px solid transparent;
+    margin: 7px 0;
+    padding: 11px 15px;
+    font-size: 13px;
+    border-radius: 10px;
+    width: 100%;
+    outline: none;
+    transition: 0.2s;
+}
+
+.container input::placeholder {
+    color: var(--texto-suave);
+}
+
+.container input:focus {
+    border-color: var(--ambar);
+}
+
+/* =========================================
+   FORMULÁRIOS E ANIMAÇÃO DE DESLIZE
+========================================= */
+
+.form-container {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    transition: all 0.6s ease-in-out;
+}
+
+.entrar {
+    left: 0;
+    width: 50%;
+    z-index: 2;
+}
+
+.container.active .entrar {
+    transform: translateX(100%);
+}
+
+.cadastro {
+    left: 0;
+    width: 50%;
+    opacity: 0;
+    z-index: 1;
+}
+
+.container.active .cadastro {
+    transform: translateX(100%);
+    opacity: 1;
+    z-index: 5;
+    animation: move 0.6s;
+}
+
+@keyframes move {
+    0%, 49.99% {
+        opacity: 0;
+        z-index: 1;
+    }
+    50%, 100% {
+        opacity: 1;
+        z-index: 5;
+    }
+}
+
+.icones {
+    margin: 16px 0;
+    display: flex;
+    gap: 8px;
+}
+
+.icones a {
+    border: 1px solid var(--borda-sutil);
+    background-color: var(--bg-input);
+    color: var(--texto-principal);
+    border-radius: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.icones a:hover {
+    border-color: var(--destaque);
+    color: var(--destaque);
+}
+
+/* =========================================
+   PAINEL LATERAL COLORIDO (LARANJA & ÂMBAR)
+========================================= */
+
+.alternar-container {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    border-radius: 90px 0 0 90px;
+    z-index: 1000;
+}
+
+.container.active .alternar-container {
+    transform: translateX(-100%);
+    border-radius: 0 90px 90px 0;
+}
+
+.alternar {
+    background: linear-gradient(135deg, #FF6B2B, #D9531E 60%, #B83B14);
+    color: #fff;
+    position: relative;
+    left: -100%;
+    height: 100%;
+    width: 200%;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.container.active .alternar {
+    transform: translateX(50%);
+}
+
+.alternar-painel {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 32px;
+    text-align: center;
+    top: 0;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.alternar-esquerdo {
+    transform: translateX(-200%);
+}
+
+.container.active .alternar-esquerdo {
+    transform: translateX(0);
+}
+
+.alternar-direito {
+    right: 0;
+    transform: translateX(0);
+}
+
+.container.active .alternar-direito {
+    transform: translateX(200%);
+}
