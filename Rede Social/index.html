@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -21,7 +20,7 @@
          1. CABEÇALHO SUPERIOR
     ====================================== -->
 
-    <header class="barra-superior">
+    <div class="barra-superior">
 
         <!-- Logo -->
         <div class="logo-marca">
@@ -63,24 +62,24 @@
             Ir para Login
         </a>
 
-    </header>
+    </div>
 
 
     <!-- =====================================
          2. CONTEÚDO PRINCIPAL
     ====================================== -->
 
-    <main class="principal">
+    <div class="principal">
 
 
         <!-- =================================
              3. MENU LATERAL ESQUERDO
         ================================== -->
 
-        <aside class="menu">
+        <div class="menu">
 
             <!-- Menu principal -->
-            <nav class="menu-principal">
+            <div class="menu-principal">
 
                 <a href="#" class="item-menu ativo">
                     <i class="fa-solid fa-house"></i>
@@ -112,11 +111,11 @@
                     <span>Perfil</span>
                 </a>
 
-            </nav>
+            </div>
 
 
             <!-- Sua biblioteca -->
-            <nav class="menu-secundario">
+            <div class="menu-secundario">
 
                 <p class="titulo-menu">
                     <i class="fa-solid fa-book-open"></i>
@@ -129,11 +128,6 @@
                 </a>
 
                 <a href="#" class="item-menu">
-                    <i class="fa-solid fa-compact-disc"></i>
-                    <span>Minhas Faixas</span>
-                </a>
-
-                <a href="#" class="item-menu">
                     <i class="fa-solid fa-user-group"></i>
                     <span>Seguindo</span>
                 </a>
@@ -143,7 +137,7 @@
                     <span>Itens Salvos</span>
                 </a>
 
-            </nav>
+            </div>
 
 
             <!-- Rodapé do menu -->
@@ -175,14 +169,14 @@
 
             </div>
 
-        </aside>
+        </div>
 
 
         <!-- =================================
              4. ÁREA CENTRAL / FEED
         ================================== -->
 
-        <section class="meio">
+        <div class="meio">
 
 
             <!-- Stories -->
@@ -238,7 +232,7 @@
                  5. PUBLICAÇÃO MUSICAL
             ================================== -->
 
-            <article class="postvertical">
+            <div class="postvertical">
 
 
                 <!-- Cabeçalho da publicação -->
@@ -322,12 +316,12 @@
 
                     <button>
                         <i class="fa-regular fa-heart"></i>
-                        <span>2,4k</span>
+                        <span>50,4k</span>
                     </button>
 
                     <button>
                         <i class="fa-regular fa-comment"></i>
-                        <span>186</span>
+                        <span>20k</span>
                     </button>
 
                     <button>
@@ -340,120 +334,207 @@
 
                 </div>
 
-            </article>
+            </div>
+
+            <div class="postvertical2">
 
 
-        </section>
+                <!-- Cabeçalho da publicação -->
+                <div class="post2">
+
+                    <img
+                        src="img/fotodeperfil.png"
+                        alt="Foto de perfil cover"
+                        class="perfil2"
+                    >
+
+                    <div class="informacoes-post">
+
+                        <p class="nome">
+                            Ahrome
+                        </p>
+
+                        <p class="data">
+                            10d atrás
+                        </p>
+
+                    </div>
+
+                    <button class="menupost">
+                        <i class="fa-solid fa-ellipsis-vertical"></i>
+                    </button>
+
+                </div>
+
+
+                <!-- Legenda da publicação -->
+                <div class="legenda-post">
+
+                    <p class="texto-legenda">
+                        Cover de Radiohead
+                    </p>
+
+
+                </div>
+
+
+                <!-- Música compartilhada -->
+                <div class="video">
+
+                    
+                    <!-- Informações e áudio -->
+                    <div class="videovertical">
+
+                        
+
+                        <video controls width="100%" class="video">
+                            <source src="Radiohead - creep (cover) - 아름 ahrome (1080p, h264).mp4" type="video/mp4">
+                            Seu navegador não suporta vídeo.
+</video>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Interações da publicação -->
+                <div class="interacoes">
+
+                    <button>
+                        <i class="fa-regular fa-heart"></i>
+                        <span>10,4k</span>
+                    </button>
+
+                    <button>
+                        <i class="fa-regular fa-comment"></i>
+                        <span>984</span>
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-repeat"></i>
+                    </button>
+
+                    <button class="salvar">
+                        <i class="fa-regular fa-bookmark"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+        </div>
 
 
         <!-- =================================
              6. COLUNA DIREITA
         ================================== -->
 
-        <aside class="destaque">
+        <div class="destaque">
 
-             <!-- Músicas em alta -->
-    <section class="cartao-direita">
-        <div class="titulo-cartao">
-            <h3>Em alta agora 🔥</h3>
-            <a href="#">Ver mais ›</a>
-        </div>
+            <!-- Músicas em alta -->
+            <div class="cartao-direita">
+                <div class="titulo-cartao">
+                    <h3>Em alta agora 🔥</h3>
+                    <a href="#">Ver mais ›</a>
+                </div>
 
-        <div class="item-alta">
-            <span class="posicao">1</span>
-            <img src="img/ordinary.png" alt="Capa de Ordinary">
-            <div class="info-direita">
-                <p>Street Spirit</p>
-                <span>Radiohead</span>
+                <div class="item-alta">
+                    <span class="posicao">1</span>
+                    <img src="img/radioheadlogo.png" alt="Capa de Ordinary">
+                    <div class="info-direita">
+                        <p>Street Spirit</p>
+                        <span>Radiohead</span>
+                    </div>
+                </div>
+
+                <div class="item-alta">
+                    <span class="posicao">2</span>
+                    <img src="img/Benson Boone.png" alt="Capa de Beautiful Things">
+                    <div class="info-direita">
+                        <p>Beautiful Things</p>
+                        <span>Benson Boone</span>
+                    </div>
+                </div>
+
+                <div class="item-alta">
+                    <span class="posicao">3</span>
+                    <img src="img/badbunny.png" alt="Capa de DtMF">
+                    <div class="info-direita">
+                        <p>DtMF</p>
+                        <span>Bad Bunny</span>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="item-alta">
-            <span class="posicao">2</span>
-            <img src="img/beautiful-things.png" alt="Capa de Beautiful Things">
-            <div class="info-direita">
-                <p>Beautiful Things</p>
-                <span>Benson Boone</span>
+
+            <!-- Sugestões de pessoas -->
+            <div class="cartao-direita">
+                <div class="titulo-cartao">
+                    <h3>Sugestões para você</h3>
+                    <a href="#">Ver mais ›</a>
+                </div>
+
+                <div class="item-sugestao">
+                    <img src="img/duda.png" alt="Foto de duda.sx">
+                    <div class="info-direita">
+                        <p>duda.sx</p>
+                        <span>Segue você</span>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+
+                <div class="item-sugestao">
+                    <img src="img/trixie.png" alt="Foto de trixie.mp3">
+                    <div class="info-direita">
+                        <p>trixie.mp3</p>
+                        <span>Segue você</span>
+                    </div>
+                    <button>Seguir</button>
+                </div>
+
+                <div class="item-sugestao">
+                    <img src="img/marcelo.png" alt="Foto de marcelozera">
+                    <div class="info-direita">
+                        <p>marcelozera</p>
+                        <span>Segue você</span>
+                    </div>
+                    <button>Seguir</button>
+                </div>
             </div>
-        </div>
 
-        <div class="item-alta">
-            <span class="posicao">3</span>
-            <img src="img/dtmf.png" alt="Capa de DtMF">
-            <div class="info-direita">
-                <p>DtMF</p>
-                <span>Bad Bunny</span>
+
+            <!-- Comunidades -->
+            <div class="cartao-direita">
+                <div class="titulo-cartao">
+                    <h3>Comunidades</h3>
+                    <a href="#">Ver mais ›</a>
+                </div>
+
+                <div class="item-comunidade">
+                    <img src="img/rock-forever.png" alt="Comunidade Rock Forever">
+                    <div class="info-direita">
+                        <p>Rock Forever</p>
+                        <span>124k membros</span>
+                    </div>
+                    <button>Entrar</button>
+                </div>
+
+                <div class="item-comunidade">
+                    <img src="img/mundo-rap.png" alt="Comunidade Mundo do Rap">
+                    <div class="info-direita">
+                        <p>Mundo do Rap</p>
+                        <span>87k membros</span>
+                    </div>
+                    <button>Entrar</button>
+                </div>
             </div>
-        </div>
-    </section>
 
-
-    <!-- Sugestões de pessoas -->
-    <section class="cartao-direita">
-        <div class="titulo-cartao">
-            <h3>Sugestões para você</h3>
-            <a href="#">Ver mais ›</a>
         </div>
 
-        <div class="item-sugestao">
-            <img src="img/duda.png" alt="Foto de duda.sx">
-            <div class="info-direita">
-                <p>duda.sx</p>
-                <span>Segue você</span>
-            </div>
-            <button>Seguir</button>
-        </div>
 
-        <div class="item-sugestao">
-            <img src="img/trixie.png" alt="Foto de trixie.mp3">
-            <div class="info-direita">
-                <p>trixie.mp3</p>
-                <span>Segue você</span>
-            </div>
-            <button>Seguir</button>
-        </div>
-
-        <div class="item-sugestao">
-            <img src="img/marcelo.png" alt="Foto de marcelозera">
-            <div class="info-direita">
-                <p>marcelozera</p>
-                <span>Segue você</span>
-            </div>
-            <button>Seguir</button>
-        </div>
-    </section>
-
-
-    <!-- Comunidades -->
-    <section class="cartao-direita">
-        <div class="titulo-cartao">
-            <h3>Comunidades</h3>
-            <a href="#">Ver mais ›</a>
-        </div>
-
-        <div class="item-comunidade">
-            <img src="img/rock-forever.png" alt="Comunidade Rock Forever">
-            <div class="info-direita">
-                <p>Rock Forever</p>
-                <span>124k membros</span>
-            </div>
-            <button>Entrar</button>
-        </div>
-
-        <div class="item-comunidade">
-            <img src="img/mundo-rap.png" alt="Comunidade Mundo do Rap">
-            <div class="info-direita">
-                <p>Mundo do Rap</p>
-                <span>87k membros</span>
-            </div>
-            <button>Entrar</button>
-        </div>
-    </section>
-
-        </aside>
-
-
-    </main>
+    </div>
 
 </body>
 </html>
