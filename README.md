@@ -20,7 +20,7 @@ Projeto desenvolvido no **Senac**, usando apenas HTML, CSS e JavaScript.
 ### Temas
 | Roxo escuro | Claro | Laranja |
 |:---:|:---:|:---:|
-| ![Tema roxo](docs/tema-roxo.png) | ![Tema claro](docs/tema-claro.png) | ![Tema laranja](docs/tema-laranja.png) |
+| <img width="1306" height="615" alt="image" src="https://github.com/user-attachments/assets/7815dde0-18ab-45c4-8563-b41393b481f8" /> | <img width="1317" height="608" alt="image" src="https://github.com/user-attachments/assets/bec6e985-3ed1-4665-83ad-f48640074d62" /> | <img width="1315" height="620" alt="image" src="https://github.com/user-attachments/assets/5aea7a80-9789-4d46-b8f3-4a5b46762cc3" /> |
 
 ## ✨ Funcionalidades
 
