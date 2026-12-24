@@ -15,9 +15,7 @@ Projeto desenvolvido no **Senac**, usando apenas HTML, CSS e JavaScript.
 ### Login e cadastro
 | Entrar | Criar conta |
 |:---:|:---:|
-| <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/e70788ed-dbc7-401b-a357-28e60e0ddc29" />
- | <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/8c66091c-f51a-4bad-90ad-66bb580c74c6" />
- |
+| <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/e70788ed-dbc7-401b-a357-28e60e0ddc29" /> | <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/8c66091c-f51a-4bad-90ad-66bb580c74c6" /> |
 
 ### Temas
 | Roxo escuro | Claro | Laranja |
