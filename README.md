@@ -69,7 +69,9 @@ Os ícones e as fontes são carregados pela internet.
 
 ## 👥 Autores
 
-- Nome — 
+- Nome —
+
+
 [@Guiltzz](https://github.com/Guiltzz)
 
 [@RafaelBueno22](https://github.com/RafaelBueno22)
