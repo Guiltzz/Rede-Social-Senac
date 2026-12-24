@@ -70,8 +70,8 @@ Os ícones e as fontes são carregados pela internet.
 ## 👥 Autores
 
 - Nome — 
-[@usuario](https://github.com/Guiltzz)
+[@Guiltzz](https://github.com/Guiltzz)
 
-[@usuario](https://github.com/RafaelBueno22)
+[@RafaelBueno22](https://github.com/RafaelBueno22)
 
 ---
