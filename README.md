@@ -9,13 +9,15 @@ Projeto desenvolvido no **Senac**, usando apenas HTML, CSS e JavaScript.
 ## 📸 Imagens do projeto
 
 ### Feed
-<img width="1320" height="620" alt="image" src="https://github.com/user-attachments/assets/22917ad3-6cbb-461c-8819-0cbaf3f2b5fb" />
+<img width="1316" height="613" alt="image" src="https://github.com/user-attachments/assets/a467c7bc-b3f9-4cb2-a414-6683573f1f94" />
 
 
 ### Login e cadastro
 | Entrar | Criar conta |
 |:---:|:---:|
-| ![Tela de login](docs/login.png) | ![Tela de cadastro](docs/cadastro.png) |
+| <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/e70788ed-dbc7-401b-a357-28e60e0ddc29" />
+ | <img width="1317" height="615" alt="image" src="https://github.com/user-attachments/assets/8c66091c-f51a-4bad-90ad-66bb580c74c6" />
+ |
 
 ### Temas
 | Roxo escuro | Claro | Laranja |
