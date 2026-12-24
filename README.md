@@ -9,7 +9,8 @@ Projeto desenvolvido no **Senac**, usando apenas HTML, CSS e JavaScript.
 ## 📸 Imagens do projeto
 
 ### Feed
-![Tela do feed](docs/feed.png)
+<img width="1320" height="620" alt="image" src="https://github.com/user-attachments/assets/22917ad3-6cbb-461c-8819-0cbaf3f2b5fb" />
+
 
 ### Login e cadastro
 | Entrar | Criar conta |
